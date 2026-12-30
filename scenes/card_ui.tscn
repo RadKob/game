@@ -3,15 +3,16 @@
 [ext_resource type="Theme" uid="uid://1doktbb68upu" path="res://main_theme.tres" id="1_5x102"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5x102"]
-size = Vector2(32, 48)
+size = Vector2(26, 30)
 
 [node name="CardUI" type="Control"]
+custom_minimum_size = Vector2(26, 30)
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_right = -224.0
-offset_bottom = -96.0
+offset_right = -230.0
+offset_bottom = -114.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("1_5x102")
@@ -41,5 +42,5 @@ collision_mask = 2
 monitorable = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="DropPointDetector"]
-position = Vector2(16, 24)
+position = Vector2(13, 15)
 shape = SubResource("RectangleShape2D_5x102")
