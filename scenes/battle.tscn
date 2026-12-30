@@ -22,7 +22,7 @@ collision_layer = 2
 position = Vector2(128, 80)
 shape = SubResource("RectangleShape2D_dn72j")
 
-[node name="BattleUI" type="CanvasLayer" parent="."]
+[node name="BattleUI" type="CanvasLayer" parent="." groups=["ui_layer"]]
 
 [node name="Hand" type="HBoxContainer" parent="BattleUI"]
 anchors_preset = 7
