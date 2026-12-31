@@ -1,0 +1,28 @@
+[gd_scene load_steps=6 format=3 uid="uid://cd7cfw5bbkder"]
+
+[ext_resource type="Texture2D" uid="uid://c1fl3gaq6ea3h" path="res://art/enemies/demons/imp.png" id="1_4a83h"]
+[ext_resource type="Script" uid="uid://dfdgajwprykmk" path="res://scenes/enemy/enemy.gd" id="1_tjssy"]
+[ext_resource type="Texture2D" uid="uid://d2jxqtbs5u8tw" path="res://art/ui/arrow.png" id="2_a3pup"]
+[ext_resource type="PackedScene" uid="uid://blj8f8tnxxti0" path="res://scenes/ui/stats_ui.tscn" id="3_40wdo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4k1nj"]
+size = Vector2(28, 32)
+
+[node name="Enemy" type="Area2D" groups=["enemies"]]
+collision_layer = 4
+script = ExtResource("1_tjssy")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_4a83h")
+
+[node name="Arrow" type="Sprite2D" parent="."]
+visible = false
+position = Vector2(-17, 0)
+texture = ExtResource("2_a3pup")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_4k1nj")
+
+[node name="StatsUI" parent="." instance=ExtResource("3_40wdo")]
+offset_top = 16.0
+offset_bottom = 32.0
