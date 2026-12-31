@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="CharacterStats" load_steps=4 format=3 uid="uid://cn4bf7lfg06lw"]
+
+[ext_resource type="Texture2D" uid="uid://bj4d0hhpkhn16" path="res://art/characters/villager.png" id="1_3ksh4"]
+[ext_resource type="Script" uid="uid://cdqv8c726yenf" path="res://custom_resources/character_stats.gd" id="2_ms8c7"]
+[ext_resource type="Resource" uid="uid://ckx3aaet71er4" path="res://characters/villager/villager_starting_deck.tres" id="3_b6lwh"]
+
+[resource]
+script = ExtResource("2_ms8c7")
+starting_deck = ExtResource("3_b6lwh")
+cards_per_turn = 5
+max_mana = 3
+max_health = 35
+art = ExtResource("1_3ksh4")
+metadata/_custom_type_script = "uid://cdqv8c726yenf"
