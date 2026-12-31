@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Stats" load_steps=3 format=3 uid="uid://cnxe6pofnuu2m"]
+
+[ext_resource type="Texture2D" uid="uid://g7tsbw18yhem" path="res://art/enemies/demons/imp.png" id="1_qhd17"]
+[ext_resource type="Script" uid="uid://cifo5btvc8625" path="res://custom_resources/stats.gd" id="1_ush0n"]
+
+[resource]
+script = ExtResource("1_ush0n")
+max_health = 10
+art = ExtResource("1_qhd17")
+metadata/_custom_type_script = "uid://cifo5btvc8625"
