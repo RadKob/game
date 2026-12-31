@@ -1,11 +1,17 @@
-[gd_scene load_steps=5 format=3 uid="uid://dbqfbg460u80m"]
+[gd_scene load_steps=9 format=3 uid="uid://dbqfbg460u80m"]
 
 [ext_resource type="Texture2D" uid="uid://cmx5md7782jj0" path="res://art/backgrounds/battle_hell_background.png" id="1_dn72j"]
 [ext_resource type="Script" uid="uid://bmi44r6da6b67" path="res://scenes/ui/hand.gd" id="2_p1qf1"]
 [ext_resource type="PackedScene" uid="uid://v7t2wqm673pl" path="res://scenes/card_ui/card_ui.tscn" id="2_th188"]
+[ext_resource type="Resource" uid="uid://oitu0s4xpui1" path="res://characters/warrior/cards/warrior_attack.tres" id="4_lpir7"]
+[ext_resource type="Resource" uid="uid://burrpshyn0vvb" path="res://characters/warrior/cards/warrior_block.tres" id="5_6vh42"]
+[ext_resource type="Texture2D" uid="uid://g7tsbw18yhem" path="res://art/enemies/demons/imp.png" id="6_6vh42"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dn72j"]
 size = Vector2(256, 75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4k1nj"]
+size = Vector2(15, 15)
 
 [node name="Battle" type="Node2D"]
 metadata/_edit_lock_ = true
@@ -22,6 +28,17 @@ collision_layer = 2
 [node name="CollisionShape2D" type="CollisionShape2D" parent="CardDropArea"]
 position = Vector2(128, 80)
 shape = SubResource("RectangleShape2D_dn72j")
+
+[node name="Enemy" type="Area2D" parent="."]
+position = Vector2(195, 100)
+collision_layer = 4
+
+[node name="Sprite2D" type="Sprite2D" parent="Enemy"]
+texture = ExtResource("6_6vh42")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemy"]
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_4k1nj")
 
 [node name="BattleUI" type="CanvasLayer" parent="." groups=["ui_layer"]]
 
@@ -41,9 +58,12 @@ script = ExtResource("2_p1qf1")
 
 [node name="CardUI" parent="BattleUI/Hand" instance=ExtResource("2_th188")]
 layout_mode = 2
+card = ExtResource("4_lpir7")
 
 [node name="CardUI2" parent="BattleUI/Hand" instance=ExtResource("2_th188")]
 layout_mode = 2
+card = ExtResource("4_lpir7")
 
 [node name="CardUI3" parent="BattleUI/Hand" instance=ExtResource("2_th188")]
 layout_mode = 2
+card = ExtResource("5_6vh42")
