@@ -15,6 +15,10 @@ run/main_scene="uid://dbqfbg460u80m"
 config/features=PackedStringArray("4.4", "Mobile")
 config/icon="res://icon.svg"
 
+[autoload]
+
+Events="*res://global/events.gd"
+
 [display]
 
 window/size/viewport_width=256
