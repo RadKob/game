@@ -1,10 +1,12 @@
-[gd_scene load_steps=10 format=3 uid="uid://dbqfbg460u80m"]
+[gd_scene load_steps=12 format=3 uid="uid://dbqfbg460u80m"]
 
 [ext_resource type="Texture2D" uid="uid://cmx5md7782jj0" path="res://art/backgrounds/battle_hell_background.png" id="1_dn72j"]
 [ext_resource type="Script" uid="uid://bmi44r6da6b67" path="res://scenes/ui/hand.gd" id="2_p1qf1"]
 [ext_resource type="PackedScene" uid="uid://v7t2wqm673pl" path="res://scenes/card_ui/card_ui.tscn" id="2_th188"]
 [ext_resource type="PackedScene" uid="uid://bahmxr7jgtqe8" path="res://scenes/card_target_selector/card_target_selector.tscn" id="3_4k1nj"]
+[ext_resource type="PackedScene" uid="uid://ddiy2fj10xl73" path="res://scenes/player/player.tscn" id="3_yahae"]
 [ext_resource type="Resource" uid="uid://oitu0s4xpui1" path="res://characters/villager/cards/villager_attack.tres" id="4_lpir7"]
+[ext_resource type="Resource" uid="uid://cn4bf7lfg06lw" path="res://characters/villager/villager.tres" id="4_v7i3o"]
 [ext_resource type="Resource" uid="uid://burrpshyn0vvb" path="res://characters/villager/cards/villager_block.tres" id="5_6vh42"]
 [ext_resource type="Texture2D" uid="uid://g7tsbw18yhem" path="res://art/enemies/demons/imp.png" id="6_6vh42"]
 
@@ -40,6 +42,10 @@ texture = ExtResource("6_6vh42")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Enemy"]
 position = Vector2(0, -1)
 shape = SubResource("RectangleShape2D_4k1nj")
+
+[node name="Player" parent="." instance=ExtResource("3_yahae")]
+position = Vector2(55, 90)
+stats = ExtResource("4_v7i3o")
 
 [node name="CardTargetSelector" parent="." instance=ExtResource("3_4k1nj")]
 

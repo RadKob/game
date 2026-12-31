@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3 uid="uid://ddiy2fj10xl73"]
+
+[ext_resource type="Texture2D" uid="uid://bj4d0hhpkhn16" path="res://art/characters/villager.png" id="1_dovo2"]
+[ext_resource type="Script" uid="uid://dgtl2wifl3qre" path="res://scenes/player/player.gd" id="1_gmlin"]
+[ext_resource type="PackedScene" uid="uid://blj8f8tnxxti0" path="res://scenes/ui/stats_ui.tscn" id="2_gmlin"]
+
+[node name="Player" type="Node2D" groups=["player"]]
+script = ExtResource("1_gmlin")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_dovo2")
+
+[node name="StatsUI" parent="." instance=ExtResource("2_gmlin")]
+offset_top = 16.0
+offset_bottom = 32.0
