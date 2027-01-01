@@ -1,10 +1,10 @@
-[gd_resource type="Resource" script_class="Card" load_steps=3 format=3 uid="uid://burrpshyn0vvb"]
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://burrpshyn0vvb"]
 
 [ext_resource type="Texture2D" uid="uid://cqffvgnx35fnf" path="res://art/stats/blockimage.png" id="1_3vkto"]
-[ext_resource type="Script" uid="uid://bjrcldl01jpsj" path="res://custom_resources/card.gd" id="1_ti8q0"]
+[ext_resource type="Script" uid="uid://dorgqvsdgtqmk" path="res://characters/villager/cards/villager_block.gd" id="1_rkt7l"]
 
 [resource]
-script = ExtResource("1_ti8q0")
+script = ExtResource("1_rkt7l")
 id = "warrior_block"
 type = 1
 target = 0

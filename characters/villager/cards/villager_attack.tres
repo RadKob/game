@@ -1,10 +1,10 @@
-[gd_resource type="Resource" script_class="Card" load_steps=3 format=3 uid="uid://oitu0s4xpui1"]
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://oitu0s4xpui1"]
 
-[ext_resource type="Script" uid="uid://bjrcldl01jpsj" path="res://custom_resources/card.gd" id="1_2jgmt"]
+[ext_resource type="Script" uid="uid://je2mfkdrr4ne" path="res://characters/villager/cards/villager_attack.gd" id="1_qslp0"]
 [ext_resource type="Texture2D" uid="uid://decgrv8eexkyk" path="res://art/pitchfork.png" id="1_tewup"]
 
 [resource]
-script = ExtResource("1_2jgmt")
+script = ExtResource("1_qslp0")
 id = "warrior_attack"
 type = 0
 target = 1
