@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="uid://dbqfbg460u80m"]
+[gd_scene load_steps=13 format=3 uid="uid://dbqfbg460u80m"]
 
 [ext_resource type="Texture2D" uid="uid://cmx5md7782jj0" path="res://art/backgrounds/battle_hell_background.png" id="1_dn72j"]
 [ext_resource type="Script" uid="uid://bmi44r6da6b67" path="res://scenes/ui/hand.gd" id="2_p1qf1"]
@@ -10,6 +10,7 @@
 [ext_resource type="Resource" uid="uid://oitu0s4xpui1" path="res://characters/villager/cards/villager_attack.tres" id="4_lpir7"]
 [ext_resource type="Resource" uid="uid://cn4bf7lfg06lw" path="res://characters/villager/villager.tres" id="4_v7i3o"]
 [ext_resource type="Resource" uid="uid://burrpshyn0vvb" path="res://characters/villager/cards/villager_block.tres" id="5_6vh42"]
+[ext_resource type="PackedScene" uid="uid://bu4yrpmummnwe" path="res://scenes/ui/mana_ui.tscn" id="11_66ngm"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dn72j"]
 size = Vector2(256, 75)
@@ -67,3 +68,6 @@ card = ExtResource("4_lpir7")
 [node name="CardUI3" parent="BattleUI/Hand" instance=ExtResource("2_th188")]
 layout_mode = 2
 card = ExtResource("5_6vh42")
+
+[node name="ManaUI" parent="BattleUI" instance=ExtResource("11_66ngm")]
+char_stats = ExtResource("4_v7i3o")
